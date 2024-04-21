@@ -1,5 +1,5 @@
 <h1 align='center'>🍃 Mozz.Env</h1>
-<p align='center'><i><strong>Your environment enhancer, based oncommunity ideas.</strong></i></p>
+<p align='center'><i><strong>Your environment enhancer, based on community ideas.</strong></i></p>
 
 ## `✨` ] What is Mozz?
 Mozz is a library that aims to facilitate the management of configurations based on the environment used. For example, you can set options for a development environment and different options for a production environment. The library arose from the need to manage multiple `.env`, `JSON` and `TOML` configuration files.
