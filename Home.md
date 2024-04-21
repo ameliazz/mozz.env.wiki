@@ -5,7 +5,7 @@
 Mozz is a library that aims to facilitate the management of configurations based on the environment used. For example, you can set options for a development environment and different options for a production environment. The library arose from the need to manage multiple `.env`, `JSON` and `TOML` configuration files.
 
 ## `🚀` ] Features
-+ *Supports `Json`, `Toml` and `Yaml files` files*;
++ *Supports `Json`, `Toml` and `Yaml` files*;
 + *Supports environment `switch` at runtime*;
 + *Supports different env and configuration file to each environment.*
 
