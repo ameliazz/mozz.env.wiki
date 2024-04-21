@@ -1,1 +1,19 @@
-Welcome to the mozz.env wiki!
+<h1 align='center'>🍃 Mozz.Env</h1>
+<p align='center'><i><strong>Your environment enhancer, based oncommunity ideas.</strong></i></p>
+
+## `✨` ] What is Mozz?
+Mozz is a library that aims to facilitate the management of configurations based on the environment used. For example, you can set options for a development environment and different options for a production environment. The library arose from the need to manage multiple `.env`, `JSON` and `TOML` configuration files.
+
+## `🚀` ] Features
++ *Supports `Json` and `Toml` files*;
++ *Supports environment `switch` at runtime*;
++ *Supports different env and configuration file to each environment.*
+
+## `📦` ] Links
++ *Docs*: [Wiki](https://github.com/Canary2000/mozz.env/wiki)
++ *Creator*: [Amélia.Zz](https://github.com/Canary2000)
++ *Library*:
++ - [npm](https://npmjs.com/package/mozz.env)
+
+<hr />
+<h4 align='center'>Made with 💜 for you, by <a href='https://github.com/Canary2000'>Amélia</a>.</h4>
