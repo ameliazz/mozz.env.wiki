@@ -1,7 +1,6 @@
 ### Settings
 |                	| Description                                                              	| Optional    	| Type          |
 |----------------------	|--------------------------------------------------------------------------	|---------	|----------	|
-| allowEnvSwitch       	| Enables the `switch()` function to switch environments at run time.      	| yes 	        | Boolean      	|
 | allowUndefinedValues 	| Enables undefined values (if disabled, they result in a throw exception) 	| yes      	| Boolean      	|
 
 ### Environment reserved keys
